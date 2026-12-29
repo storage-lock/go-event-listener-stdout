@@ -33,6 +33,10 @@ _发布日期：2023-08-07_
 
 - 完善文档和ci
 
-## Unreleased
+## v0.1.1
+_发布日期：2026-12-30_
 
-- build: 升级依赖到 go-storage/go-storage-lock v0.1.0
+### 构建
+
+- factory 依赖从伪版本改为已发布 v0.1.0
+
